@@ -1,0 +1,94 @@
+
+# Digital Logic Lab
+
+A collection of digital electronics projects, experiments, and learning resources.
+
+## About
+
+Digital Logic Lab is a personal electronics project focused on exploring digital logic and computer architecture from the ground up.
+
+The goal is to understand how digital systems work by designing and building circuits from individual electronic components, especially transistors.
+
+The projects range from basic logic gates to more complex digital systems, with the long-term goal of building a computer from discrete transistors.
+
+## Projects
+
+The repository currently includes the following projects:
+
+### Logic Gates
+- NOR Gate
+- NOT Gate
+
+### Combinational Logic
+- Full Adder
+
+### Clock Circuits
+- Adjustable Clock
+
+More projects will be added as development progresses.
+
+## Documentation
+
+Projects may include:
+
+- Circuit schematics
+- Logical explanations and Boolean expressions
+- Truth tables
+- Component lists
+- Simulation results
+- Measurements and test results
+- Photos of physical implementations
+
+The available documentation depends on the individual project.
+
+## Tools
+
+- KiCad – circuit design and schematics
+- Git – version control
+- Additional simulation and development tools as needed
+
+## Repository Structure
+
+```text
+digital-logic-lab/
+├── README.md
+├── .gitignore
+├── LICENSE-HARDWARE
+├── LICENSE-DOCUMENTATION
+├── LICENSE-CODE
+├── projects/
+├── documentation/
+├── libraries/
+└── assets/
+```
+
+## Project Status
+
+This repository is continuously evolving.
+
+Projects may be in different stages of development, from initial experiments to completed and tested circuits.
+
+## Future Goals
+
+Some planned areas of exploration include:
+
+- Half Adders
+- More complex combinational logic
+- Sequential logic circuits
+- Registers and memory
+- Arithmetic Logic Unit (ALU)
+- A transistor-based 4-bit computer
+
+These are future goals and are not necessarily implemented yet.
+
+## License
+
+Different parts of this repository are distributed under different licenses:
+
+- Hardware designs (schematics, PCB layouts and related design files): CERN-OHL-P-2.0 (`LICENSE-HARDWARE`)
+- Documentation and media (explanatory text, photos and documentation graphics): CC BY 4.0 (`LICENSE-DOCUMENTATION`)
+- Software and source code: MIT License (`LICENSE-CODE`)
+
+Each license applies only to the respective content created by the repository contributors.
+
+Third-party materials may be subject to their own licenses. Their original license terms and attribution requirements must be respected.

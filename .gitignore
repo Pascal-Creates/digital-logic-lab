@@ -1,0 +1,17 @@
+
+# KiCad backup files
+*.kicad_sch-bak
+*.kicad_pcb-bak
+
+# KiCad local settings
+*.kicad_prl
+
+# Temporary files
+*.tmp
+*.bak
+*~
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
