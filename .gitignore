@@ -1,17 +1,42 @@
 
+# ==========================================
+# KiCad
+# ==========================================
+
+# Local history and internal history repositories
+**/.history/
+
+# Lock files
+*.lck
+
+# Local project settings
+*.kicad_prl
+
 # KiCad backup files
 *.kicad_sch-bak
 *.kicad_pcb-bak
 
-# KiCad local settings
-*.kicad_prl
+# KiCad cache
+**/fp-info-cache
 
-# Temporary files
-*.tmp
+# Temporary backup files
 *.bak
+*.tmp
 *~
 
-# Operating system files
+# ==========================================
+# Operating System
+# ==========================================
+
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# ==========================================
+# IDEs and editors
+# ==========================================
+
+.vscode/
+.idea/
+*.swp
+*.swo
