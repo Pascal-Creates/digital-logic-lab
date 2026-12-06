@@ -31,7 +31,11 @@ The schematic was created using KiCad.
 
 Project files are located in the [`design/`](design/) directory.
 
-## Images
+## Schematic
+
+<p align="center">
+  <img src="images/schematic.png" width="400" alt="NOT gate schematic">
+</p>
 
 ## Images
 
@@ -43,8 +47,8 @@ Project files are located in the [`design/`](design/) directory.
   </tr>
   <tr>
     <td><img src="images/circuit-detail.jpg" width="150"></td>
-    <td><img src="images/output-high.jpg" width="150"></td>
-    <td><img src="images/output-low.jpg" width="150"></td>
+    <td><img src="images/output-high.jpg" width="250"></td>
+    <td><img src="images/output-low.jpg" width="250"></td>
   </tr>
 </table>
 
