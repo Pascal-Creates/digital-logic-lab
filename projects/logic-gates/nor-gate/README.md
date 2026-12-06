@@ -58,4 +58,4 @@ Project files are located in the [`design/`](design/) directory.
 
 ## Status
 
-**Completed** – The circuit has been built and its NOT gate behavior has been demonstrated using an LED.
+**Completed** – The circuit has been built and its NOR gate behavior has been demonstrated using an LED.
