@@ -16,14 +16,9 @@ The projects range from basic logic gates to more complex digital systems, with 
 The repository currently includes the following projects:
 
 ### Logic Gates
-- NOR Gate
-- NOT Gate
 
-### Combinational Logic
-- Full Adder
-
-### Clock Circuits
-- Adjustable Clock
+- [NOR Gate](projects/logic-gates/nor-gate/README.md)
+- [NOT Gate](projects/logic-gates/not-gate/README.md)
 
 More projects will be added as development progresses.
 
