@@ -33,14 +33,20 @@ Project files are located in the [`design/`](design/) directory.
 
 ## Images
 
-### Circuit Detail
-![Circuit detail](images/circuit-detail.jpg)
+## Images
 
-### Input LOW – Output HIGH
-![Input LOW, output HIGH](images/output-high.jpg)
-
-### Input HIGH – Output LOW
-![Input HIGH, output LOW](images/output-low.jpg)
+<table>
+  <tr>
+    <th>Circuit Detail</th>
+    <th>Input LOW – Output HIGH</th>
+    <th>Input HIGH – Output LOW</th>
+  </tr>
+  <tr>
+    <td><img src="images/circuit-detail.jpg" width="150"></td>
+    <td><img src="images/output-high.jpg" width="150"></td>
+    <td><img src="images/output-low.jpg" width="150"></td>
+  </tr>
+</table>
 
 ## Status
 
