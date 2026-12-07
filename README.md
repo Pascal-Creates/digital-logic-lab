@@ -1,4 +1,3 @@
-
 # Digital Logic Lab
 
 A collection of digital electronics projects, experiments, and learning resources.
@@ -10,6 +9,10 @@ Digital Logic Lab is a personal electronics project focused on exploring digital
 The goal is to understand how digital systems work by designing and building circuits from individual electronic components, especially transistors.
 
 The projects range from basic logic gates to more complex digital systems, with the long-term goal of building a computer from discrete transistors.
+
+## Electrical Specifications
+
+Unless otherwise specified, all circuits and projects operate at a supply voltage of 5V DC.
 
 ## Projects
 
@@ -36,7 +39,7 @@ Projects may include:
 
 The available documentation depends on the individual project.
 
-## Tools
+## Tools & Technologies
 
 - KiCad – circuit design and schematics
 - Git – version control
