@@ -26,6 +26,7 @@ The repository currently includes the following projects:
 ### Arithmetic Circuits
 
 - [Full Adder](projects/arithmetic-circuits/full-adder/README.md)
+- [4-Bit Ripple-Carry Adder](projects/arithmetic-circuits/4bit-ripple-carry-adder/README.md)
 
 More projects will be added as development progresses.
 
@@ -63,7 +64,8 @@ digital-logic-lab/
 │   │   ├── nor-gate/
 │   │   └── not-gate/
 │   └── arithmetic-circuits/
-│       └── full-adder/
+│       ├── full-adder/
+│       └── 4bit-ripple-carry-adder/
 ├── documentation/
 ├── libraries/
 └── assets/
