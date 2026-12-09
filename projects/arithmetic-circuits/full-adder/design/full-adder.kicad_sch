@@ -652,7 +652,7 @@
 		)
 		(pin "A" input
 			(at 107.95 73.66 180)
-			(uuid "16778103-aece-48b4-8409-879f3695ccea")
+			(uuid "8b9aa253-5c59-4492-9b0a-cc00665006f1")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -662,7 +662,7 @@
 		)
 		(pin "B" input
 			(at 107.95 78.74 180)
-			(uuid "20210425-ae9a-4dee-ab65-2d57c117f060")
+			(uuid "b6253cfe-a8f4-4e8d-9434-5f8922d468bd")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -672,7 +672,7 @@
 		)
 		(pin "Y" output
 			(at 120.65 76.2 0)
-			(uuid "fb2eff50-8f27-4bec-94fb-eaaa8be453e1")
+			(uuid "707fbe42-af33-404a-ba7a-c39d8483cc12")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -681,9 +681,18 @@
 			)
 		)
 		(instances
-			(project "full-adder"
-				(path "/6ec0f32e-b3bc-4e4e-8112-88872415656c"
-					(page "3")
+			(project "4bit-ripple-carry-adder"
+				(path "/4b99688d-e843-4f98-9ca7-6518704d7109/e9acfc3e-804f-451f-bd39-8c65e54ff7ab"
+					(page "5")
+				)
+				(path "/4b99688d-e843-4f98-9ca7-6518704d7109/32156032-b8ea-41ae-a5f7-641424fcc49d"
+					(page "13")
+				)
+				(path "/4b99688d-e843-4f98-9ca7-6518704d7109/528f17c6-00e0-4247-a0e7-c428dec1ac2b"
+					(page "24")
+				)
+				(path "/4b99688d-e843-4f98-9ca7-6518704d7109/8ff43f41-4713-4d16-9e8a-301ed9a73a55"
+					(page "34")
 				)
 			)
 		)
@@ -729,7 +738,7 @@
 		)
 		(pin "A" input
 			(at 184.15 124.46 180)
-			(uuid "e46988f5-2c8f-448a-a04f-a674aeceda29")
+			(uuid "03dfdb8e-d723-470b-9e79-8669f48c6928")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -739,7 +748,7 @@
 		)
 		(pin "B" input
 			(at 184.15 129.54 180)
-			(uuid "7651471b-b815-4225-8a02-2f7c387a3575")
+			(uuid "8d690ede-50a4-4df4-b535-49e7027b9b82")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -749,7 +758,7 @@
 		)
 		(pin "Y" output
 			(at 196.85 127 0)
-			(uuid "e65069a0-d255-418e-943d-988d10c3ef76")
+			(uuid "2d8fb9bb-b97a-4e61-9f4c-ac316af74e6c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -758,9 +767,18 @@
 			)
 		)
 		(instances
-			(project "full-adder"
-				(path "/6ec0f32e-b3bc-4e4e-8112-88872415656c"
-					(page "8")
+			(project "4bit-ripple-carry-adder"
+				(path "/4b99688d-e843-4f98-9ca7-6518704d7109/e9acfc3e-804f-451f-bd39-8c65e54ff7ab"
+					(page "9")
+				)
+				(path "/4b99688d-e843-4f98-9ca7-6518704d7109/32156032-b8ea-41ae-a5f7-641424fcc49d"
+					(page "17")
+				)
+				(path "/4b99688d-e843-4f98-9ca7-6518704d7109/528f17c6-00e0-4247-a0e7-c428dec1ac2b"
+					(page "28")
+				)
+				(path "/4b99688d-e843-4f98-9ca7-6518704d7109/8ff43f41-4713-4d16-9e8a-301ed9a73a55"
+					(page "38")
 				)
 			)
 		)
@@ -806,7 +824,7 @@
 		)
 		(pin "A" input
 			(at 82.55 86.36 180)
-			(uuid "13aabe40-13ee-4bc9-97a0-ec94126acfd8")
+			(uuid "f18df3e5-aa62-45e2-aaf9-74881171d7c3")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -816,7 +834,7 @@
 		)
 		(pin "B" input
 			(at 82.55 91.44 180)
-			(uuid "dd826eba-5871-45ba-b419-7fa3aad2c513")
+			(uuid "99b75205-ca78-4ca1-8a7f-569c8af57fde")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -826,7 +844,7 @@
 		)
 		(pin "Y" output
 			(at 95.25 88.9 0)
-			(uuid "b0f4134b-5160-4c23-9600-276e4ad57273")
+			(uuid "7800868b-d2f7-4937-bde0-e7b75f06272c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -835,9 +853,18 @@
 			)
 		)
 		(instances
-			(project "full-adder"
-				(path "/6ec0f32e-b3bc-4e4e-8112-88872415656c"
-					(page "2")
+			(project "4bit-ripple-carry-adder"
+				(path "/4b99688d-e843-4f98-9ca7-6518704d7109/e9acfc3e-804f-451f-bd39-8c65e54ff7ab"
+					(page "4")
+				)
+				(path "/4b99688d-e843-4f98-9ca7-6518704d7109/32156032-b8ea-41ae-a5f7-641424fcc49d"
+					(page "12")
+				)
+				(path "/4b99688d-e843-4f98-9ca7-6518704d7109/528f17c6-00e0-4247-a0e7-c428dec1ac2b"
+					(page "23")
+				)
+				(path "/4b99688d-e843-4f98-9ca7-6518704d7109/8ff43f41-4713-4d16-9e8a-301ed9a73a55"
+					(page "33")
 				)
 			)
 		)
@@ -883,7 +910,7 @@
 		)
 		(pin "A" input
 			(at 184.15 99.06 180)
-			(uuid "143e8724-c76b-4bfb-bd7c-15bc27f036ee")
+			(uuid "492af661-126f-421d-99fa-16e329c4f742")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -893,7 +920,7 @@
 		)
 		(pin "B" input
 			(at 184.15 104.14 180)
-			(uuid "d222eb6a-41ba-480e-b4f2-00057e7223a6")
+			(uuid "a28103d2-7c7d-4492-9999-c5060be11435")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -903,7 +930,7 @@
 		)
 		(pin "Y" output
 			(at 196.85 101.6 0)
-			(uuid "b391024e-9f17-40a9-9eae-ece43794da77")
+			(uuid "d3523305-7c16-469b-a187-f19a622c8242")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -912,9 +939,18 @@
 			)
 		)
 		(instances
-			(project "full-adder"
-				(path "/6ec0f32e-b3bc-4e4e-8112-88872415656c"
-					(page "7")
+			(project "4bit-ripple-carry-adder"
+				(path "/4b99688d-e843-4f98-9ca7-6518704d7109/e9acfc3e-804f-451f-bd39-8c65e54ff7ab"
+					(page "10")
+				)
+				(path "/4b99688d-e843-4f98-9ca7-6518704d7109/32156032-b8ea-41ae-a5f7-641424fcc49d"
+					(page "18")
+				)
+				(path "/4b99688d-e843-4f98-9ca7-6518704d7109/528f17c6-00e0-4247-a0e7-c428dec1ac2b"
+					(page "29")
+				)
+				(path "/4b99688d-e843-4f98-9ca7-6518704d7109/8ff43f41-4713-4d16-9e8a-301ed9a73a55"
+					(page "39")
 				)
 			)
 		)
@@ -960,7 +996,7 @@
 		)
 		(pin "A" input
 			(at 158.75 111.76 180)
-			(uuid "0fce3ec4-1949-4c92-9d2a-d66eb61deb98")
+			(uuid "fc773f8b-af5c-4359-992d-3f53b5ca336a")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -970,7 +1006,7 @@
 		)
 		(pin "B" input
 			(at 158.75 116.84 180)
-			(uuid "4c33d190-d4a2-42a8-9cf0-ffda946c34fd")
+			(uuid "6af7eb9d-861e-4ba2-b0c1-76e857cbc24e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -980,7 +1016,7 @@
 		)
 		(pin "Y" output
 			(at 171.45 114.3 0)
-			(uuid "0e90844b-d915-4453-968b-0defef909b7f")
+			(uuid "8e06316a-2ab6-4ef7-b5da-90f5173bf2c4")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -989,9 +1025,18 @@
 			)
 		)
 		(instances
-			(project "full-adder"
-				(path "/6ec0f32e-b3bc-4e4e-8112-88872415656c"
-					(page "6")
+			(project "4bit-ripple-carry-adder"
+				(path "/4b99688d-e843-4f98-9ca7-6518704d7109/e9acfc3e-804f-451f-bd39-8c65e54ff7ab"
+					(page "8")
+				)
+				(path "/4b99688d-e843-4f98-9ca7-6518704d7109/32156032-b8ea-41ae-a5f7-641424fcc49d"
+					(page "16")
+				)
+				(path "/4b99688d-e843-4f98-9ca7-6518704d7109/528f17c6-00e0-4247-a0e7-c428dec1ac2b"
+					(page "27")
+				)
+				(path "/4b99688d-e843-4f98-9ca7-6518704d7109/8ff43f41-4713-4d16-9e8a-301ed9a73a55"
+					(page "37")
 				)
 			)
 		)
@@ -1037,7 +1082,7 @@
 		)
 		(pin "A" input
 			(at 209.55 73.66 180)
-			(uuid "c7f2341e-6abf-43b8-b50b-28e8ee601c9b")
+			(uuid "c41fcd7a-ba1c-44eb-bacd-728af1df83b0")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1047,7 +1092,7 @@
 		)
 		(pin "B" input
 			(at 209.55 78.74 180)
-			(uuid "64f95e47-7d69-4963-982f-e5336f24237d")
+			(uuid "6a09bb9f-18f7-4252-ba97-2149c49dc1c9")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1057,7 +1102,7 @@
 		)
 		(pin "Y" output
 			(at 222.25 76.2 0)
-			(uuid "97453a27-c4aa-4c1c-94c9-d794efb86622")
+			(uuid "1f1f2099-93ed-478b-a843-d55bf32cbe62")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1066,9 +1111,18 @@
 			)
 		)
 		(instances
-			(project "full-adder"
-				(path "/6ec0f32e-b3bc-4e4e-8112-88872415656c"
-					(page "10")
+			(project "4bit-ripple-carry-adder"
+				(path "/4b99688d-e843-4f98-9ca7-6518704d7109/e9acfc3e-804f-451f-bd39-8c65e54ff7ab"
+					(page "11")
+				)
+				(path "/4b99688d-e843-4f98-9ca7-6518704d7109/32156032-b8ea-41ae-a5f7-641424fcc49d"
+					(page "19")
+				)
+				(path "/4b99688d-e843-4f98-9ca7-6518704d7109/528f17c6-00e0-4247-a0e7-c428dec1ac2b"
+					(page "30")
+				)
+				(path "/4b99688d-e843-4f98-9ca7-6518704d7109/8ff43f41-4713-4d16-9e8a-301ed9a73a55"
+					(page "40")
 				)
 			)
 		)
@@ -1114,7 +1168,7 @@
 		)
 		(pin "A" input
 			(at 133.35 86.36 180)
-			(uuid "f9962657-b4a3-4f06-98e4-3a7dd5cc8339")
+			(uuid "ddf87d51-4be1-4f47-b0ba-442a99ea0e91")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1124,7 +1178,7 @@
 		)
 		(pin "B" input
 			(at 133.35 91.44 180)
-			(uuid "7de7e711-799f-464b-9db9-160b41b7697c")
+			(uuid "955d1c22-904d-4681-821b-585808e5b4e8")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1134,7 +1188,7 @@
 		)
 		(pin "Y" output
 			(at 146.05 88.9 0)
-			(uuid "85e81b38-4de3-4594-8e71-d0975cd56a61")
+			(uuid "259712ae-ce2e-4630-bb21-1eddeded41ef")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1143,9 +1197,18 @@
 			)
 		)
 		(instances
-			(project "full-adder"
-				(path "/6ec0f32e-b3bc-4e4e-8112-88872415656c"
-					(page "5")
+			(project "4bit-ripple-carry-adder"
+				(path "/4b99688d-e843-4f98-9ca7-6518704d7109/e9acfc3e-804f-451f-bd39-8c65e54ff7ab"
+					(page "6")
+				)
+				(path "/4b99688d-e843-4f98-9ca7-6518704d7109/32156032-b8ea-41ae-a5f7-641424fcc49d"
+					(page "14")
+				)
+				(path "/4b99688d-e843-4f98-9ca7-6518704d7109/528f17c6-00e0-4247-a0e7-c428dec1ac2b"
+					(page "25")
+				)
+				(path "/4b99688d-e843-4f98-9ca7-6518704d7109/8ff43f41-4713-4d16-9e8a-301ed9a73a55"
+					(page "35")
 				)
 			)
 		)
@@ -1191,7 +1254,7 @@
 		)
 		(pin "A" input
 			(at 209.55 111.76 180)
-			(uuid "8832d955-9fd1-447b-912c-987f673974b4")
+			(uuid "4796dd92-4aa7-4f25-bcf4-80968e095b71")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1201,7 +1264,7 @@
 		)
 		(pin "B" input
 			(at 209.55 116.84 180)
-			(uuid "9ebcbfd2-f794-4b76-8bf6-bc5e1ab4cb10")
+			(uuid "e76dc3a9-312b-4fdf-a8db-746819040a82")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1211,7 +1274,7 @@
 		)
 		(pin "Y" output
 			(at 222.25 114.3 0)
-			(uuid "04f15996-8de5-4822-a0b8-e4f384363f01")
+			(uuid "3cdb1ce4-75e0-450f-97c9-0f04f031791d")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1220,9 +1283,18 @@
 			)
 		)
 		(instances
-			(project "full-adder"
-				(path "/6ec0f32e-b3bc-4e4e-8112-88872415656c"
-					(page "9")
+			(project "4bit-ripple-carry-adder"
+				(path "/4b99688d-e843-4f98-9ca7-6518704d7109/e9acfc3e-804f-451f-bd39-8c65e54ff7ab"
+					(page "21")
+				)
+				(path "/4b99688d-e843-4f98-9ca7-6518704d7109/32156032-b8ea-41ae-a5f7-641424fcc49d"
+					(page "20")
+				)
+				(path "/4b99688d-e843-4f98-9ca7-6518704d7109/528f17c6-00e0-4247-a0e7-c428dec1ac2b"
+					(page "31")
+				)
+				(path "/4b99688d-e843-4f98-9ca7-6518704d7109/8ff43f41-4713-4d16-9e8a-301ed9a73a55"
+					(page "41")
 				)
 			)
 		)
@@ -1268,7 +1340,7 @@
 		)
 		(pin "A" input
 			(at 107.95 99.06 180)
-			(uuid "fcf42b7e-3cf1-40f5-8323-b3ac4221e1de")
+			(uuid "84a9a6d6-9f65-4a59-80f8-2408d17cc891")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1278,7 +1350,7 @@
 		)
 		(pin "B" input
 			(at 107.95 104.14 180)
-			(uuid "d9bb908a-c81b-4bc8-8db4-c8fd2300156b")
+			(uuid "2d49dd31-6e1c-4f98-97ee-2a742557d721")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1288,7 +1360,7 @@
 		)
 		(pin "Y" output
 			(at 120.65 101.6 0)
-			(uuid "a95e5fdb-f7ae-49d3-8777-4c1aa41aca90")
+			(uuid "dbbafce6-2d1d-43fe-a945-6fbdd1ea9daf")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1297,17 +1369,20 @@
 			)
 		)
 		(instances
-			(project "full-adder"
-				(path "/6ec0f32e-b3bc-4e4e-8112-88872415656c"
-					(page "4")
+			(project "4bit-ripple-carry-adder"
+				(path "/4b99688d-e843-4f98-9ca7-6518704d7109/e9acfc3e-804f-451f-bd39-8c65e54ff7ab"
+					(page "7")
+				)
+				(path "/4b99688d-e843-4f98-9ca7-6518704d7109/32156032-b8ea-41ae-a5f7-641424fcc49d"
+					(page "15")
+				)
+				(path "/4b99688d-e843-4f98-9ca7-6518704d7109/528f17c6-00e0-4247-a0e7-c428dec1ac2b"
+					(page "26")
+				)
+				(path "/4b99688d-e843-4f98-9ca7-6518704d7109/8ff43f41-4713-4d16-9e8a-301ed9a73a55"
+					(page "36")
 				)
 			)
 		)
 	)
-	(sheet_instances
-		(path "/"
-			(page "1")
-		)
-	)
-	(embedded_fonts no)
 )

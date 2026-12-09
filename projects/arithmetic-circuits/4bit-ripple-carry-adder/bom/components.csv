@@ -1,0 +1,4 @@
+Reference, Component     , Value              , Quantity
+Q1-Q36   , NPN Transistor, General-purpose NPN,       36
+R1-R36   , Resistor      , 1 kΩ               ,       36
+R37-R108 , Resistor      , 10 kΩ              ,       72
