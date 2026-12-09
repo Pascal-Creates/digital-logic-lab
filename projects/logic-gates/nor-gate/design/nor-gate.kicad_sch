@@ -391,6 +391,260 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:GND"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GND_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:VCC"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "VCC"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"VCC\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "VCC_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "VCC_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(junction
 		(at 144.78 102.87)
@@ -406,6 +660,16 @@
 	)
 	(wire
 		(pts
+			(xy 152.4 107.95) (xy 152.4 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "37a85b0d-062a-451f-b82e-a11487e569a3")
+	)
+	(wire
+		(pts
 			(xy 132.08 107.95) (xy 137.16 107.95)
 		)
 		(stroke
@@ -413,16 +677,6 @@
 			(type default)
 		)
 		(uuid "3ab769ab-ec86-491b-ab00-0a6fc66946cb")
-	)
-	(wire
-		(pts
-			(xy 152.4 107.95) (xy 152.4 113.03)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3b3a09f2-c5dd-419f-883d-b29ac17b5dca")
 	)
 	(wire
 		(pts
@@ -474,17 +728,6 @@
 		)
 		(uuid "c41d1349-dcf2-4b87-a506-e440ded13542")
 	)
-	(hierarchical_label "VCC"
-		(shape passive)
-		(at 152.4 85.09 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "745d7795-7b14-4061-9f92-ae8633a1b758")
-	)
 	(hierarchical_label "A"
 		(shape input)
 		(at 132.08 97.79 180)
@@ -506,17 +749,6 @@
 			(justify left)
 		)
 		(uuid "99cb1994-6c34-48c4-829b-8cda09516ec6")
-	)
-	(hierarchical_label "GND"
-		(shape passive)
-		(at 152.4 113.03 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "b42ed905-a000-4ae1-9af0-c0f2d1104e72")
 	)
 	(hierarchical_label "B"
 		(shape input)
@@ -541,7 +773,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "44eb443c-d878-4b1a-aa35-87aeb10f2a1e")
-		(property "Reference" "R1"
+		(property "Reference" "R3"
 			(at 154.94 92.7099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -597,15 +829,47 @@
 			)
 		)
 		(pin "1"
-			(uuid "c844ce19-d958-4b5e-b4c7-f6b24555bd33")
+			(uuid "2e077f03-b4bd-47f1-8567-ca1e58038cc5")
 		)
 		(pin "2"
-			(uuid "512bcd0e-a128-442a-b19d-d7530aa637f4")
+			(uuid "a07b7811-4faa-43f1-93ee-9a42b256fbc9")
 		)
 		(instances
-			(project "nor-gate"
-				(path "/ea6071b4-50af-4a2b-9894-1e3075614974"
-					(reference "R1")
+			(project "full-adder"
+				(path "/6ec0f32e-b3bc-4e4e-8112-88872415656c/7a66ff02-d55b-4e1e-8b69-4f8f982411f2"
+					(reference "R6")
+					(unit 1)
+				)
+				(path "/6ec0f32e-b3bc-4e4e-8112-88872415656c/8c7d79cb-6161-45c6-af40-60644603cacb"
+					(reference "R21")
+					(unit 1)
+				)
+				(path "/6ec0f32e-b3bc-4e4e-8112-88872415656c/9c99d622-f29d-4983-bd49-46f4f65002bc"
+					(reference "R3")
+					(unit 1)
+				)
+				(path "/6ec0f32e-b3bc-4e4e-8112-88872415656c/a89f65a5-19b5-4752-a405-9c862a2d6648"
+					(reference "R18")
+					(unit 1)
+				)
+				(path "/6ec0f32e-b3bc-4e4e-8112-88872415656c/b51d4eec-6b01-4fb1-92a8-cafe22c994fe"
+					(reference "R15")
+					(unit 1)
+				)
+				(path "/6ec0f32e-b3bc-4e4e-8112-88872415656c/c8fd8726-438c-45c1-8bed-cb19f5ee056c"
+					(reference "R27")
+					(unit 1)
+				)
+				(path "/6ec0f32e-b3bc-4e4e-8112-88872415656c/d8c2d0d3-5189-4a09-b074-09609e0c7c29"
+					(reference "R12")
+					(unit 1)
+				)
+				(path "/6ec0f32e-b3bc-4e4e-8112-88872415656c/e3ae9dfa-5cc1-446e-a157-15d60010b649"
+					(reference "R24")
+					(unit 1)
+				)
+				(path "/6ec0f32e-b3bc-4e4e-8112-88872415656c/fd421963-02bd-43b6-a923-614c239f94a6"
+					(reference "R9")
 					(unit 1)
 				)
 			)
@@ -704,18 +968,270 @@
 			)
 		)
 		(pin "2"
-			(uuid "8d4b340d-c58b-464c-9369-5e5032012128")
+			(uuid "3e6bee24-0c79-4fe6-ba29-0a129185d656")
 		)
 		(pin "1"
-			(uuid "bd137f9f-097c-4b24-9199-8631f0319860")
+			(uuid "8643601d-d798-47e2-977d-660d3f883dd4")
 		)
 		(pin "3"
-			(uuid "9e816971-4247-4619-97e2-86c1ea1fddd8")
+			(uuid "a3132607-8f30-44e4-86b0-5c2be53dc037")
 		)
 		(instances
-			(project "nor-gate"
-				(path "/ea6071b4-50af-4a2b-9894-1e3075614974"
+			(project "full-adder"
+				(path "/6ec0f32e-b3bc-4e4e-8112-88872415656c/7a66ff02-d55b-4e1e-8b69-4f8f982411f2"
+					(reference "Q2")
+					(unit 1)
+				)
+				(path "/6ec0f32e-b3bc-4e4e-8112-88872415656c/8c7d79cb-6161-45c6-af40-60644603cacb"
+					(reference "Q7")
+					(unit 1)
+				)
+				(path "/6ec0f32e-b3bc-4e4e-8112-88872415656c/9c99d622-f29d-4983-bd49-46f4f65002bc"
 					(reference "Q1")
+					(unit 1)
+				)
+				(path "/6ec0f32e-b3bc-4e4e-8112-88872415656c/a89f65a5-19b5-4752-a405-9c862a2d6648"
+					(reference "Q6")
+					(unit 1)
+				)
+				(path "/6ec0f32e-b3bc-4e4e-8112-88872415656c/b51d4eec-6b01-4fb1-92a8-cafe22c994fe"
+					(reference "Q5")
+					(unit 1)
+				)
+				(path "/6ec0f32e-b3bc-4e4e-8112-88872415656c/c8fd8726-438c-45c1-8bed-cb19f5ee056c"
+					(reference "Q9")
+					(unit 1)
+				)
+				(path "/6ec0f32e-b3bc-4e4e-8112-88872415656c/d8c2d0d3-5189-4a09-b074-09609e0c7c29"
+					(reference "Q4")
+					(unit 1)
+				)
+				(path "/6ec0f32e-b3bc-4e4e-8112-88872415656c/e3ae9dfa-5cc1-446e-a157-15d60010b649"
+					(reference "Q8")
+					(unit 1)
+				)
+				(path "/6ec0f32e-b3bc-4e4e-8112-88872415656c/fd421963-02bd-43b6-a923-614c239f94a6"
+					(reference "Q3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VCC")
+		(at 152.4 85.09 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c827bf24-97d1-4da7-a330-672df7191994")
+		(property "Reference" "#PWR02"
+			(at 152.4 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VCC"
+			(at 152.4 80.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 152.4 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 152.4 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VCC\""
+			(at 152.4 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a869e6f5-25e7-417e-a7d3-23ec1e61671d")
+		)
+		(instances
+			(project "full-adder"
+				(path "/6ec0f32e-b3bc-4e4e-8112-88872415656c/7a66ff02-d55b-4e1e-8b69-4f8f982411f2"
+					(reference "#PWR03")
+					(unit 1)
+				)
+				(path "/6ec0f32e-b3bc-4e4e-8112-88872415656c/8c7d79cb-6161-45c6-af40-60644603cacb"
+					(reference "#PWR013")
+					(unit 1)
+				)
+				(path "/6ec0f32e-b3bc-4e4e-8112-88872415656c/9c99d622-f29d-4983-bd49-46f4f65002bc"
+					(reference "#PWR02")
+					(unit 1)
+				)
+				(path "/6ec0f32e-b3bc-4e4e-8112-88872415656c/a89f65a5-19b5-4752-a405-9c862a2d6648"
+					(reference "#PWR011")
+					(unit 1)
+				)
+				(path "/6ec0f32e-b3bc-4e4e-8112-88872415656c/b51d4eec-6b01-4fb1-92a8-cafe22c994fe"
+					(reference "#PWR09")
+					(unit 1)
+				)
+				(path "/6ec0f32e-b3bc-4e4e-8112-88872415656c/c8fd8726-438c-45c1-8bed-cb19f5ee056c"
+					(reference "#PWR017")
+					(unit 1)
+				)
+				(path "/6ec0f32e-b3bc-4e4e-8112-88872415656c/d8c2d0d3-5189-4a09-b074-09609e0c7c29"
+					(reference "#PWR07")
+					(unit 1)
+				)
+				(path "/6ec0f32e-b3bc-4e4e-8112-88872415656c/e3ae9dfa-5cc1-446e-a157-15d60010b649"
+					(reference "#PWR015")
+					(unit 1)
+				)
+				(path "/6ec0f32e-b3bc-4e4e-8112-88872415656c/fd421963-02bd-43b6-a923-614c239f94a6"
+					(reference "#PWR05")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 152.4 114.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d5f76027-0a21-4bc5-a52f-6ad808ca12d9")
+		(property "Reference" "#PWR01"
+			(at 152.4 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 152.4 119.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 152.4 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 152.4 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 152.4 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "10b064db-59f9-4a96-a3b5-5ce1b744586d")
+		)
+		(instances
+			(project "full-adder"
+				(path "/6ec0f32e-b3bc-4e4e-8112-88872415656c/7a66ff02-d55b-4e1e-8b69-4f8f982411f2"
+					(reference "#PWR04")
+					(unit 1)
+				)
+				(path "/6ec0f32e-b3bc-4e4e-8112-88872415656c/8c7d79cb-6161-45c6-af40-60644603cacb"
+					(reference "#PWR014")
+					(unit 1)
+				)
+				(path "/6ec0f32e-b3bc-4e4e-8112-88872415656c/9c99d622-f29d-4983-bd49-46f4f65002bc"
+					(reference "#PWR01")
+					(unit 1)
+				)
+				(path "/6ec0f32e-b3bc-4e4e-8112-88872415656c/a89f65a5-19b5-4752-a405-9c862a2d6648"
+					(reference "#PWR012")
+					(unit 1)
+				)
+				(path "/6ec0f32e-b3bc-4e4e-8112-88872415656c/b51d4eec-6b01-4fb1-92a8-cafe22c994fe"
+					(reference "#PWR010")
+					(unit 1)
+				)
+				(path "/6ec0f32e-b3bc-4e4e-8112-88872415656c/c8fd8726-438c-45c1-8bed-cb19f5ee056c"
+					(reference "#PWR018")
+					(unit 1)
+				)
+				(path "/6ec0f32e-b3bc-4e4e-8112-88872415656c/d8c2d0d3-5189-4a09-b074-09609e0c7c29"
+					(reference "#PWR08")
+					(unit 1)
+				)
+				(path "/6ec0f32e-b3bc-4e4e-8112-88872415656c/e3ae9dfa-5cc1-446e-a157-15d60010b649"
+					(reference "#PWR016")
+					(unit 1)
+				)
+				(path "/6ec0f32e-b3bc-4e4e-8112-88872415656c/fd421963-02bd-43b6-a923-614c239f94a6"
+					(reference "#PWR06")
 					(unit 1)
 				)
 			)
@@ -733,7 +1249,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e2d11f11-c52d-4d31-b69f-f9293f25fea1")
-		(property "Reference" "R2"
+		(property "Reference" "R1"
 			(at 140.97 91.44 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -787,15 +1303,47 @@
 			)
 		)
 		(pin "1"
-			(uuid "293093ca-c670-408f-a051-aea6be2e818c")
+			(uuid "a7b13c61-aa9f-4de1-ada8-1cbac6d6ca2c")
 		)
 		(pin "2"
-			(uuid "b744ee15-8c83-4b1d-8c91-29c562ff9faf")
+			(uuid "0ce797af-658c-4aeb-825b-0b6d4cc06455")
 		)
 		(instances
-			(project "nor-gate"
-				(path "/ea6071b4-50af-4a2b-9894-1e3075614974"
-					(reference "R2")
+			(project "full-adder"
+				(path "/6ec0f32e-b3bc-4e4e-8112-88872415656c/7a66ff02-d55b-4e1e-8b69-4f8f982411f2"
+					(reference "R4")
+					(unit 1)
+				)
+				(path "/6ec0f32e-b3bc-4e4e-8112-88872415656c/8c7d79cb-6161-45c6-af40-60644603cacb"
+					(reference "R19")
+					(unit 1)
+				)
+				(path "/6ec0f32e-b3bc-4e4e-8112-88872415656c/9c99d622-f29d-4983-bd49-46f4f65002bc"
+					(reference "R1")
+					(unit 1)
+				)
+				(path "/6ec0f32e-b3bc-4e4e-8112-88872415656c/a89f65a5-19b5-4752-a405-9c862a2d6648"
+					(reference "R16")
+					(unit 1)
+				)
+				(path "/6ec0f32e-b3bc-4e4e-8112-88872415656c/b51d4eec-6b01-4fb1-92a8-cafe22c994fe"
+					(reference "R13")
+					(unit 1)
+				)
+				(path "/6ec0f32e-b3bc-4e4e-8112-88872415656c/c8fd8726-438c-45c1-8bed-cb19f5ee056c"
+					(reference "R25")
+					(unit 1)
+				)
+				(path "/6ec0f32e-b3bc-4e4e-8112-88872415656c/d8c2d0d3-5189-4a09-b074-09609e0c7c29"
+					(reference "R10")
+					(unit 1)
+				)
+				(path "/6ec0f32e-b3bc-4e4e-8112-88872415656c/e3ae9dfa-5cc1-446e-a157-15d60010b649"
+					(reference "R22")
+					(unit 1)
+				)
+				(path "/6ec0f32e-b3bc-4e4e-8112-88872415656c/fd421963-02bd-43b6-a923-614c239f94a6"
+					(reference "R7")
 					(unit 1)
 				)
 			)
@@ -813,7 +1361,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f76ab205-b3ba-4cc0-997e-eac3af0c4efa")
-		(property "Reference" "R3"
+		(property "Reference" "R2"
 			(at 140.97 101.6 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -867,24 +1415,50 @@
 			)
 		)
 		(pin "1"
-			(uuid "09147b7d-aec9-464a-bddb-f3babaf12883")
+			(uuid "67288ad9-c55d-449c-84b3-66610b421a5e")
 		)
 		(pin "2"
-			(uuid "50f6b781-8967-487b-a64d-3264a38f6876")
+			(uuid "e1f9a367-fb7c-4963-979c-6432377d91e1")
 		)
 		(instances
-			(project "nor-gate"
-				(path "/ea6071b4-50af-4a2b-9894-1e3075614974"
-					(reference "R3")
+			(project "full-adder"
+				(path "/6ec0f32e-b3bc-4e4e-8112-88872415656c/7a66ff02-d55b-4e1e-8b69-4f8f982411f2"
+					(reference "R5")
+					(unit 1)
+				)
+				(path "/6ec0f32e-b3bc-4e4e-8112-88872415656c/8c7d79cb-6161-45c6-af40-60644603cacb"
+					(reference "R20")
+					(unit 1)
+				)
+				(path "/6ec0f32e-b3bc-4e4e-8112-88872415656c/9c99d622-f29d-4983-bd49-46f4f65002bc"
+					(reference "R2")
+					(unit 1)
+				)
+				(path "/6ec0f32e-b3bc-4e4e-8112-88872415656c/a89f65a5-19b5-4752-a405-9c862a2d6648"
+					(reference "R17")
+					(unit 1)
+				)
+				(path "/6ec0f32e-b3bc-4e4e-8112-88872415656c/b51d4eec-6b01-4fb1-92a8-cafe22c994fe"
+					(reference "R14")
+					(unit 1)
+				)
+				(path "/6ec0f32e-b3bc-4e4e-8112-88872415656c/c8fd8726-438c-45c1-8bed-cb19f5ee056c"
+					(reference "R26")
+					(unit 1)
+				)
+				(path "/6ec0f32e-b3bc-4e4e-8112-88872415656c/d8c2d0d3-5189-4a09-b074-09609e0c7c29"
+					(reference "R11")
+					(unit 1)
+				)
+				(path "/6ec0f32e-b3bc-4e4e-8112-88872415656c/e3ae9dfa-5cc1-446e-a157-15d60010b649"
+					(reference "R23")
+					(unit 1)
+				)
+				(path "/6ec0f32e-b3bc-4e4e-8112-88872415656c/fd421963-02bd-43b6-a923-614c239f94a6"
+					(reference "R8")
 					(unit 1)
 				)
 			)
 		)
 	)
-	(sheet_instances
-		(path "/"
-			(page "1")
-		)
-	)
-	(embedded_fonts no)
 )

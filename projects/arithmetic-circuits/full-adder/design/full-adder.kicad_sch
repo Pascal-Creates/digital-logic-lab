@@ -1,0 +1,1313 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "6ec0f32e-b3bc-4e4e-8112-88872415656c")
+	(paper "A4")
+	(title_block
+		(date "2026-12-09")
+	)
+	(lib_symbols)
+	(text "Not connected at this crossing ->"
+		(exclude_from_sim no)
+		(at 165.608 98.044 0)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+		)
+		(uuid "82f66968-7828-499c-a54c-fe5218045fff")
+	)
+	(text "Not connected at this crossing ->"
+		(exclude_from_sim no)
+		(at 88.646 72.644 0)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+		)
+		(uuid "9e489f6c-0465-420a-8b86-86839d408a69")
+	)
+	(junction
+		(at 177.8 114.3)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1ffe479a-86f2-4c82-86cd-ed3a9e89f372")
+	)
+	(junction
+		(at 101.6 88.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2b990dab-0a8b-4179-9d94-62b174cb090f")
+	)
+	(junction
+		(at 101.6 78.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "89de76d7-841a-4982-91f7-47ed04c62c74")
+	)
+	(junction
+		(at 152.4 116.84)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9cc8dee1-717c-4201-a105-11498b8b83a5")
+	)
+	(junction
+		(at 69.85 86.36)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "adcef02e-e6ee-4259-a89e-c937548e7eb7")
+	)
+	(junction
+		(at 76.2 104.14)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "dcf8ccfc-2944-409c-8d44-7770539ac1f1")
+	)
+	(junction
+		(at 177.8 104.14)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f2b348df-a279-4bdf-a072-9bc1b05ba5cb")
+	)
+	(junction
+		(at 152.4 99.06)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fd3561af-963b-409f-96b1-acbfbd61896c")
+	)
+	(wire
+		(pts
+			(xy 177.8 124.46) (xy 177.8 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "029df1fe-1743-4af0-8e46-65d44b84a725")
+	)
+	(wire
+		(pts
+			(xy 63.5 104.14) (xy 76.2 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "02bdf02e-82b7-4ec3-a5ae-0b9c6652dba2")
+	)
+	(wire
+		(pts
+			(xy 177.8 104.14) (xy 177.8 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0408aa51-7779-450e-9884-034b3182cc37")
+	)
+	(wire
+		(pts
+			(xy 152.4 99.06) (xy 152.4 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "08f9a453-5d98-477f-a6d2-b8b9b48e7ed0")
+	)
+	(wire
+		(pts
+			(xy 152.4 99.06) (xy 184.15 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "153a3094-66a3-4e72-85d1-88a90dffb53a")
+	)
+	(wire
+		(pts
+			(xy 203.2 111.76) (xy 209.55 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1ae4e306-fb88-437e-8a70-0f5597993270")
+	)
+	(wire
+		(pts
+			(xy 222.25 114.3) (xy 241.3 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1c7d1bab-95da-4f43-b51c-6d6268a40ae4")
+	)
+	(wire
+		(pts
+			(xy 63.5 116.84) (xy 152.4 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "20944d50-fc9c-4dad-ab82-d9cc0e7ec4cd")
+	)
+	(wire
+		(pts
+			(xy 69.85 73.66) (xy 69.85 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "210383eb-1180-44da-b09c-c57d30582cb3")
+	)
+	(wire
+		(pts
+			(xy 127 76.2) (xy 127 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2435c8dd-8c43-44bb-b9bc-5e200f9e91e3")
+	)
+	(wire
+		(pts
+			(xy 101.6 99.06) (xy 107.95 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "255706d2-12b1-45a1-b4b6-d10bcd9a7ee2")
+	)
+	(wire
+		(pts
+			(xy 184.15 104.14) (xy 177.8 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2d06d02f-d380-4c70-9874-fb47d544abd1")
+	)
+	(wire
+		(pts
+			(xy 152.4 116.84) (xy 158.75 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2dc6c236-56d5-4f61-9d60-f3a879497640")
+	)
+	(wire
+		(pts
+			(xy 69.85 73.66) (xy 107.95 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2f24220b-9397-4485-95db-775a2bd7ab28")
+	)
+	(wire
+		(pts
+			(xy 203.2 63.5) (xy 203.2 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "34fb4ea3-50f5-4e36-9275-35a589d943a6")
+	)
+	(wire
+		(pts
+			(xy 184.15 124.46) (xy 177.8 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3ab90f74-8500-401c-8cf6-83b6800759d9")
+	)
+	(wire
+		(pts
+			(xy 101.6 63.5) (xy 203.2 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "40c4c62e-d0cf-4b0b-b44b-cd1d37c6937f")
+	)
+	(wire
+		(pts
+			(xy 63.5 95.25) (xy 69.85 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4fa3a4fa-6503-4a49-9b18-614d4bc36157")
+	)
+	(wire
+		(pts
+			(xy 107.95 78.74) (xy 101.6 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5c4e0103-4c64-45c0-9b57-21628bfbe3e6")
+	)
+	(wire
+		(pts
+			(xy 203.2 116.84) (xy 203.2 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "64e53fd8-5c4d-4540-a5a4-b11075372802")
+	)
+	(wire
+		(pts
+			(xy 184.15 129.54) (xy 152.4 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "69218560-559b-4ca4-9632-02d133341281")
+	)
+	(wire
+		(pts
+			(xy 177.8 104.14) (xy 177.8 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6f8b1be0-8d20-40b3-a853-1996ef9049d4")
+	)
+	(wire
+		(pts
+			(xy 82.55 91.44) (xy 76.2 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "712f22a7-8080-4e66-8741-9cfec926cc8a")
+	)
+	(wire
+		(pts
+			(xy 69.85 86.36) (xy 69.85 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "76c9041f-1ac8-4a39-bf31-5b5253bd5bfd")
+	)
+	(wire
+		(pts
+			(xy 101.6 88.9) (xy 101.6 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7d883936-42df-4e2a-8330-28f2feba861c")
+	)
+	(wire
+		(pts
+			(xy 146.05 88.9) (xy 152.4 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7da66cec-c57b-49ea-8876-5d1680be8884")
+	)
+	(wire
+		(pts
+			(xy 203.2 101.6) (xy 203.2 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "85db4dfd-d4d6-4802-858c-68091608a01c")
+	)
+	(wire
+		(pts
+			(xy 120.65 101.6) (xy 127 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "87973049-6490-4f77-934d-5325fbd91541")
+	)
+	(wire
+		(pts
+			(xy 196.85 101.6) (xy 203.2 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "89e03283-d36b-4eb6-995c-bee74194a7d3")
+	)
+	(wire
+		(pts
+			(xy 177.8 114.3) (xy 171.45 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8e68c964-82ae-4691-812d-62cf933fec66")
+	)
+	(wire
+		(pts
+			(xy 133.35 91.44) (xy 127 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "903cef29-a2d1-4045-b45a-a7a4e9601e07")
+	)
+	(wire
+		(pts
+			(xy 203.2 127) (xy 196.85 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "97f6a5c5-ec4e-40d7-ab1f-7942cbab5ef5")
+	)
+	(wire
+		(pts
+			(xy 76.2 104.14) (xy 107.95 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9cf16fe0-8134-4239-a10b-2696c655dd79")
+	)
+	(wire
+		(pts
+			(xy 127 91.44) (xy 127 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9e62560d-5651-4ea2-8501-33705c699da1")
+	)
+	(wire
+		(pts
+			(xy 76.2 91.44) (xy 76.2 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab03f249-9ee5-4449-93a0-08fc184a1ee2")
+	)
+	(wire
+		(pts
+			(xy 101.6 78.74) (xy 101.6 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab1ef229-14d8-4566-9c45-efe0ec721148")
+	)
+	(wire
+		(pts
+			(xy 69.85 86.36) (xy 82.55 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b310a35b-c3da-482b-8887-9dc8ee0be06f")
+	)
+	(wire
+		(pts
+			(xy 101.6 78.74) (xy 101.6 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ba04a264-d333-4a02-b34c-d5e8dca5923d")
+	)
+	(wire
+		(pts
+			(xy 209.55 116.84) (xy 203.2 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d28d8d08-5eae-4c18-b2cd-e99b7af58d85")
+	)
+	(wire
+		(pts
+			(xy 152.4 88.9) (xy 152.4 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d434661b-c999-48ec-94c7-701d887d60c4")
+	)
+	(wire
+		(pts
+			(xy 127 86.36) (xy 133.35 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dd8d8828-3e84-4cee-a161-fcdcfdab62aa")
+	)
+	(wire
+		(pts
+			(xy 203.2 73.66) (xy 209.55 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dfaecf22-ec14-4ccb-8469-a2df86bb9858")
+	)
+	(wire
+		(pts
+			(xy 101.6 88.9) (xy 95.25 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e2550dae-1994-4480-9f30-c2e83929938b")
+	)
+	(wire
+		(pts
+			(xy 177.8 78.74) (xy 209.55 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e47a08e6-2cc1-4be5-be69-38b51f1509c0")
+	)
+	(wire
+		(pts
+			(xy 120.65 76.2) (xy 127 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ed886a9f-ff22-4684-bc86-59b05dc234f4")
+	)
+	(wire
+		(pts
+			(xy 152.4 111.76) (xy 158.75 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f89d6708-549d-4b4d-a119-9a9b41993b75")
+	)
+	(wire
+		(pts
+			(xy 222.25 76.2) (xy 241.3 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fa2f1532-eac4-4b7e-a5e0-a783c29c1970")
+	)
+	(wire
+		(pts
+			(xy 152.4 129.54) (xy 152.4 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fa6a2b1e-f952-466b-b8aa-cf200cab8200")
+	)
+	(hierarchical_label "CarryOut"
+		(shape output)
+		(at 241.3 76.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "135a5a1f-a25b-4919-98fc-5eded028abfe")
+	)
+	(hierarchical_label "Sum"
+		(shape output)
+		(at 241.3 114.3 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "274dcc74-6205-4fd5-835f-1653113af05e")
+	)
+	(hierarchical_label "B"
+		(shape input)
+		(at 63.5 104.14 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "415cfaee-6f64-4a51-a3cb-14aaea7032c8")
+	)
+	(hierarchical_label "CarryIn"
+		(shape input)
+		(at 63.5 116.84 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c0142bb2-caaf-4e93-8e47-3d2377a7630d")
+	)
+	(hierarchical_label "A"
+		(shape input)
+		(at 63.5 95.25 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d5f98af4-8152-45fa-853d-5f5693c088dd")
+	)
+	(sheet
+		(at 107.95 69.85)
+		(size 12.7 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "7a66ff02-d55b-4e1e-8b69-4f8f982411f2")
+		(property "Sheetname" "NOR2"
+			(at 107.95 69.1384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "../../../logic-gates/nor-gate/design/nor-gate.kicad_sch"
+			(at 107.95 83.1346 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "A" input
+			(at 107.95 73.66 180)
+			(uuid "16778103-aece-48b4-8409-879f3695ccea")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "B" input
+			(at 107.95 78.74 180)
+			(uuid "20210425-ae9a-4dee-ab65-2d57c117f060")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "Y" output
+			(at 120.65 76.2 0)
+			(uuid "fb2eff50-8f27-4bec-94fb-eaaa8be453e1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "full-adder"
+				(path "/6ec0f32e-b3bc-4e4e-8112-88872415656c"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 184.15 120.65)
+		(size 12.7 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "8c7d79cb-6161-45c6-af40-60644603cacb")
+		(property "Sheetname" "NOR7"
+			(at 184.15 119.9384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "../../../logic-gates/nor-gate/design/nor-gate.kicad_sch"
+			(at 184.15 133.9346 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "A" input
+			(at 184.15 124.46 180)
+			(uuid "e46988f5-2c8f-448a-a04f-a674aeceda29")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "B" input
+			(at 184.15 129.54 180)
+			(uuid "7651471b-b815-4225-8a02-2f7c387a3575")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "Y" output
+			(at 196.85 127 0)
+			(uuid "e65069a0-d255-418e-943d-988d10c3ef76")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "full-adder"
+				(path "/6ec0f32e-b3bc-4e4e-8112-88872415656c"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 82.55 82.55)
+		(size 12.7 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "9c99d622-f29d-4983-bd49-46f4f65002bc")
+		(property "Sheetname" "NOR1"
+			(at 82.55 81.8384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "../../../logic-gates/nor-gate/design/nor-gate.kicad_sch"
+			(at 82.55 95.8346 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "A" input
+			(at 82.55 86.36 180)
+			(uuid "13aabe40-13ee-4bc9-97a0-ec94126acfd8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "B" input
+			(at 82.55 91.44 180)
+			(uuid "dd826eba-5871-45ba-b419-7fa3aad2c513")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "Y" output
+			(at 95.25 88.9 0)
+			(uuid "b0f4134b-5160-4c23-9600-276e4ad57273")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "full-adder"
+				(path "/6ec0f32e-b3bc-4e4e-8112-88872415656c"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 184.15 95.25)
+		(size 12.7 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "a89f65a5-19b5-4752-a405-9c862a2d6648")
+		(property "Sheetname" "NOR6"
+			(at 184.15 94.5384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "../../../logic-gates/nor-gate/design/nor-gate.kicad_sch"
+			(at 184.15 108.5346 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "A" input
+			(at 184.15 99.06 180)
+			(uuid "143e8724-c76b-4bfb-bd7c-15bc27f036ee")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "B" input
+			(at 184.15 104.14 180)
+			(uuid "d222eb6a-41ba-480e-b4f2-00057e7223a6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "Y" output
+			(at 196.85 101.6 0)
+			(uuid "b391024e-9f17-40a9-9eae-ece43794da77")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "full-adder"
+				(path "/6ec0f32e-b3bc-4e4e-8112-88872415656c"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 158.75 107.95)
+		(size 12.7 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "b51d4eec-6b01-4fb1-92a8-cafe22c994fe")
+		(property "Sheetname" "NOR5"
+			(at 158.75 107.2384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "../../../logic-gates/nor-gate/design/nor-gate.kicad_sch"
+			(at 158.75 121.2346 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "A" input
+			(at 158.75 111.76 180)
+			(uuid "0fce3ec4-1949-4c92-9d2a-d66eb61deb98")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "B" input
+			(at 158.75 116.84 180)
+			(uuid "4c33d190-d4a2-42a8-9cf0-ffda946c34fd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "Y" output
+			(at 171.45 114.3 0)
+			(uuid "0e90844b-d915-4453-968b-0defef909b7f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "full-adder"
+				(path "/6ec0f32e-b3bc-4e4e-8112-88872415656c"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 209.55 69.85)
+		(size 12.7 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "c8fd8726-438c-45c1-8bed-cb19f5ee056c")
+		(property "Sheetname" "NOR9"
+			(at 209.55 69.1384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "../../../logic-gates/nor-gate/design/nor-gate.kicad_sch"
+			(at 209.55 83.1346 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "A" input
+			(at 209.55 73.66 180)
+			(uuid "c7f2341e-6abf-43b8-b50b-28e8ee601c9b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "B" input
+			(at 209.55 78.74 180)
+			(uuid "64f95e47-7d69-4963-982f-e5336f24237d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "Y" output
+			(at 222.25 76.2 0)
+			(uuid "97453a27-c4aa-4c1c-94c9-d794efb86622")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "full-adder"
+				(path "/6ec0f32e-b3bc-4e4e-8112-88872415656c"
+					(page "10")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 133.35 82.55)
+		(size 12.7 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "d8c2d0d3-5189-4a09-b074-09609e0c7c29")
+		(property "Sheetname" "NOR4"
+			(at 133.35 81.8384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "../../../logic-gates/nor-gate/design/nor-gate.kicad_sch"
+			(at 133.35 95.8346 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "A" input
+			(at 133.35 86.36 180)
+			(uuid "f9962657-b4a3-4f06-98e4-3a7dd5cc8339")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "B" input
+			(at 133.35 91.44 180)
+			(uuid "7de7e711-799f-464b-9db9-160b41b7697c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "Y" output
+			(at 146.05 88.9 0)
+			(uuid "85e81b38-4de3-4594-8e71-d0975cd56a61")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "full-adder"
+				(path "/6ec0f32e-b3bc-4e4e-8112-88872415656c"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 209.55 107.95)
+		(size 12.7 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "e3ae9dfa-5cc1-446e-a157-15d60010b649")
+		(property "Sheetname" "NOR8"
+			(at 209.55 107.2384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "../../../logic-gates/nor-gate/design/nor-gate.kicad_sch"
+			(at 209.55 121.2346 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "A" input
+			(at 209.55 111.76 180)
+			(uuid "8832d955-9fd1-447b-912c-987f673974b4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "B" input
+			(at 209.55 116.84 180)
+			(uuid "9ebcbfd2-f794-4b76-8bf6-bc5e1ab4cb10")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "Y" output
+			(at 222.25 114.3 0)
+			(uuid "04f15996-8de5-4822-a0b8-e4f384363f01")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "full-adder"
+				(path "/6ec0f32e-b3bc-4e4e-8112-88872415656c"
+					(page "9")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 107.95 95.25)
+		(size 12.7 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "fd421963-02bd-43b6-a923-614c239f94a6")
+		(property "Sheetname" "NOR3"
+			(at 107.95 94.5384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "../../../logic-gates/nor-gate/design/nor-gate.kicad_sch"
+			(at 107.95 108.5346 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "A" input
+			(at 107.95 99.06 180)
+			(uuid "fcf42b7e-3cf1-40f5-8323-b3ac4221e1de")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "B" input
+			(at 107.95 104.14 180)
+			(uuid "d9bb908a-c81b-4bc8-8db4-c8fd2300156b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "Y" output
+			(at 120.65 101.6 0)
+			(uuid "a95e5fdb-f7ae-49d3-8777-4c1aa41aca90")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "full-adder"
+				(path "/6ec0f32e-b3bc-4e4e-8112-88872415656c"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

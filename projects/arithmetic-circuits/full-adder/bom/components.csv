@@ -1,0 +1,4 @@
+Reference, Component     , Value              , Quantity
+Q1-Q9    , NPN Transistor, General-purpose NPN,        9
+R1-R9    , Resistor      , 1 kΩ               ,        9
+R10-R27  , Resistor      , 10 kΩ              ,       18
