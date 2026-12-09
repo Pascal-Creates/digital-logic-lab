@@ -38,8 +38,8 @@ See [`bom/components.csv`](bom/components.csv) for the bill of materials.
 |    0    |    0    |        0       |    0    |         0        |
 |    0    |    0    |        1       |    1    |         0        |
 |    0    |    1    |        0       |    1    |         0        |
-|    0    |    1    |        1       |    0    |         1        |
 |    1    |    0    |        0       |    1    |         0        |
+|    0    |    1    |        1       |    0    |         1        |
 |    1    |    0    |        1       |    0    |         1        |
 |    1    |    1    |        0       |    0    |         1        |
 |    1    |    1    |        1       |    1    |         1        |
@@ -68,7 +68,9 @@ Project files are located in the `design/` directory.
 
 ## Schematic
 
-\<p align="center">   \<img src="images/schematic.png" width="600" alt="Full adder schematic"> \</p>
+<p align="center">
+  <img src="images/schematic.png" width="600" alt="Full adder schematic">
+</p>
 
 ## Images
 
@@ -87,26 +89,38 @@ Project files are located in the `design/` directory.
 
 ## Example Calculations
 
-The following examples demonstrate the full adder's behavior with different binary input combinations.
+The following examples demonstrate the full adder's behavior with different binary input combinations, including their decimal equivalents.
 
 ### Example 1: 1 + 1 + 0
 
-\<p align="center">   \<img src="images/example-1-plus-1-plus-0.jpg" width="350" alt="Full adder example with inputs 1, 1 and 0"> \</p>
+<p align="center">
+  <img src="images/example-1-plus-1-plus-0.jpg" width="350" alt="Full adder example with inputs 1, 1 and 0">
+</p>
 
-Binary addition:
+**Binary addition:**
 
-1 + 1 + 0 = 10
+1 + 1 + 0 = 10₂
+
+**Decimal equivalent:**
+
+1 + 1 + 0 = 2₁₀
 
 - Sum (S) = 0
 - Carry-Out (Cout) = 1
 
 ### Example 2: 1 + 1 + 1
 
-\<p align="center">   \<img src="images/example-1-plus-1-plus-1.jpg" width="350" alt="Full adder example with inputs 1, 1 and 1"> \</p>
+<p align="center">
+  <img src="images/example-1-plus-1-plus-1.jpg" width="350" alt="Full adder example with inputs 1, 1 and 1">
+</p>
 
-Binary addition:
+**Binary addition:**
 
-1 + 1 + 1 = 11
+1 + 1 + 1 = 11₂
+
+**Decimal equivalent:**
+
+1 + 1 + 1 = 3₁₀
 
 - Sum (S) = 1
 - Carry-Out (Cout) = 1
