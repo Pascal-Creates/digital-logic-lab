@@ -23,6 +23,10 @@ The repository currently includes the following projects:
 - [NOR Gate](projects/logic-gates/nor-gate/README.md)
 - [NOT Gate](projects/logic-gates/not-gate/README.md)
 
+### Arithmetic Circuits
+
+- [Full Adder](projects/arithmetic-circuits/full-adder/README.md)
+
 More projects will be added as development progresses.
 
 ## Documentation
@@ -55,6 +59,11 @@ digital-logic-lab/
 ├── LICENSE-DOCUMENTATION
 ├── LICENSE-CODE
 ├── projects/
+│   ├── logic-gates/
+│   │   ├── nor-gate/
+│   │   └── not-gate/
+│   └── arithmetic-circuits/
+│       └── full-adder/
 ├── documentation/
 ├── libraries/
 └── assets/
@@ -70,7 +79,6 @@ Projects may be in different stages of development, from initial experiments to 
 
 Some planned areas of exploration include:
 
-- Half Adders
 - More complex combinational logic
 - Sequential logic circuits
 - Registers and memory
