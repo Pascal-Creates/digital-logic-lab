@@ -60,7 +60,7 @@ Cout = (A AND B) OR (Cin AND (A XOR B))
 
 The full adder is constructed from nine NOR gates.
 
-Each NOR gate is implemented using discrete electronic components, based on the design of the [NOR Gate](../../logic-gates/nor-gate/).
+Each NOR gate is implemented using discrete electronic components, based on the design of the [NOR Gate](../../logic-gates/nor-gate/README.md).
 
 The schematic was created using KiCad.
 
