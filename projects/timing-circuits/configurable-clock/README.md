@@ -90,17 +90,20 @@ Project files are located in the `design/` directory.
 
 The following GIFs demonstrate the clock generator operating at different output frequencies.
 
-**Fast Clock:**
-
-<p align="center">
-  <img src="videos/clock-fast.gif" width="400" alt="Configurable clock operating at a high frequency">
-</p>
-
-**Slow Clock:**
-
-<p align="center">
-  <img src="videos/clock-slow.gif" width="400" alt="Configurable clock operating at a low frequency">
-</p>
+<table>
+  <tr>
+    <th>Fast Clock</th>
+    <th>Slow Clock</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="videos/clock-fast.gif" width="180" alt="Clock operating at a high frequency">
+    </td>
+    <td align="center">
+      <img src="videos/clock-slow.gif" width="180" alt="Clock operating at a low frequency">
+    </td>
+  </tr>
+</table>
 
 **Note:** The GIF recordings may have reduced visual quality due to the conversion process.
 
