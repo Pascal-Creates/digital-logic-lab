@@ -109,4 +109,4 @@ The following GIFs demonstrate the clock generator operating at different output
 
 ## Status
 
-**Completed** – The configurable clock generator demonstrates adjustable clock frequency and manual clock control using discrete electronic components.</>
+**Completed** – The configurable clock generator demonstrates adjustable clock frequency and manual clock control using discrete electronic components.
