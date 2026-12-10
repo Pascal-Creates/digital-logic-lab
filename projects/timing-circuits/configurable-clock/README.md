@@ -97,10 +97,10 @@ The following GIFs demonstrate the clock generator operating at different output
   </tr>
   <tr>
     <td align="center">
-      <img src="videos/clock-fast.gif" width="180" alt="Clock operating at a high frequency">
+      <img src="videos/clock-fast-loop.gif" width="180" alt="Clock operating at a high frequency">
     </td>
     <td align="center">
-      <img src="videos/clock-slow.gif" width="180" alt="Clock operating at a low frequency">
+      <img src="videos/clock-slow-loop.gif" width="180" alt="Clock operating at a low frequency">
     </td>
   </tr>
 </table>
