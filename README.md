@@ -8,7 +8,7 @@ Digital Logic Lab is a personal electronics project focused on exploring digital
 
 The goal is to understand how digital systems work by designing and building circuits from individual electronic components, especially transistors.
 
-The projects range from basic logic gates to more complex digital systems, with the long-term goal of building a computer from discrete transistors.
+The projects range from basic logic gates and arithmetic circuits to timing and sequential logic, with the long-term goal of building a computer from discrete transistors.
 
 ## Electrical Specifications
 
@@ -28,6 +28,10 @@ The repository currently includes the following projects:
 - [Full Adder](projects/arithmetic-circuits/full-adder/README.md)
 - [4-Bit Ripple-Carry Adder](projects/arithmetic-circuits/4bit-ripple-carry-adder/README.md)
 
+### Timing Circuits
+
+- [Configurable Clock](projects/timing-circuits/configurable-clock/README.md)
+
 More projects will be added as development progresses.
 
 ## Documentation
@@ -41,6 +45,7 @@ Projects may include:
 - Simulation results
 - Measurements and test results
 - Photos of physical implementations
+- Animated demonstrations (GIFs)
 
 The available documentation depends on the individual project.
 
@@ -63,12 +68,11 @@ digital-logic-lab/
 │   ├── logic-gates/
 │   │   ├── nor-gate/
 │   │   └── not-gate/
-│   └── arithmetic-circuits/
-│       ├── full-adder/
-│       └── 4bit-ripple-carry-adder/
-├── documentation/
-├── libraries/
-└── assets/
+│   ├── arithmetic-circuits/
+│   │   ├── full-adder/
+│   │   └── 4bit-ripple-carry-adder/
+│   └── timing-circuits/
+        └── configurable-clock/
 ```
 
 ## Project Status

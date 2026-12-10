@@ -1,0 +1,7 @@
+Reference, Component             , Value        , Quantity
+Q1-3     , NPN Transistor        , BC549        ,        3
+R1-6     , Resistor              , 1 kΩ         ,        6
+R7       , Resistor              , 10 kΩ        ,        1
+RV1      , Potentiometer         , 10 kΩ        ,        1
+C1       , Electrolytic Capacitor, 100 µF / 35 V,        1
+SW1      , SPDT Slide Switch     , 3-pin (ON-ON),        1

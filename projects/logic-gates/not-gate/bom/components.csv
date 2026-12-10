@@ -1,4 +1,4 @@
-Reference, Component     , Value              , Quantity
-Q1       , NPN Transistor, General-purpose NPN,        1
-R1       , Resistor      , 1 kΩ               ,        1
-R2       , Resistor      , 10 kΩ              ,        1
+Reference, Component     , Value, Quantity
+Q1       , NPN Transistor, BC549,        1
+R1       , Resistor      , 1 kΩ ,        1
+R2       , Resistor      , 10 kΩ,        1
