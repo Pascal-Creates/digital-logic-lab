@@ -53,19 +53,22 @@ Project files are located in the [`design/`](design/) directory.
 
 ## Images
 
-<p align="center">
-  <img src="images/circuit-detail-1.jpg" width="250" alt="XOR gate circuit detail 1">
-  <img src="images/circuit-detail-2.jpg" width="250" alt="XOR gate circuit detail 2">
-</p>
-
 <table>
+  <tr>
+    <th>Circuit Detail 1</th>
+    <th>Circuit Detail 2</th>
+  </tr>
+  <tr>
+    <td><img src="images/circuit-detail-1.jpg" width="200" alt="XOR gate circuit detail 1"></td>
+    <td><img src="images/circuit-detail-2.jpg" width="200" alt="XOR gate circuit detail 2"></td>
+  </tr>
   <tr>
     <th>Inputs Equal – Output LOW</th>
     <th>Inputs Different – Output HIGH</th>
   </tr>
   <tr>
-    <td><img src="images/output-low.jpg" width="250" alt="XOR gate with equal inputs and LOW output"></td>
-    <td><img src="images/output-high.jpg" width="250" alt="XOR gate with different inputs and HIGH output"></td>
+    <td><img src="images/output-low.jpg" width="200" alt="XOR gate with equal inputs and LOW output"></td>
+    <td><img src="images/output-high.jpg" width="200" alt="XOR gate with different inputs and HIGH output"></td>
   </tr>
 </table>
 
