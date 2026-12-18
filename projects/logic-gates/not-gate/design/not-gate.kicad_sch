@@ -726,7 +726,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2904c0d4-e9a7-4843-847f-c917f73e7d16")
-		(property "Reference" "R2"
+		(property "Reference" "R13"
 			(at 135.89 101.6 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -786,6 +786,12 @@
 			(uuid "dd4bc1df-0963-4a4f-ad57-3e7177ac34da")
 		)
 		(instances
+			(project "xor-gate"
+				(path "/3d087e8c-199f-4784-b088-02b40e1b901b/40e6b205-049a-4029-9583-d27f3a1f592b"
+					(reference "R13")
+					(unit 1)
+				)
+			)
 			(project "not-gate"
 				(path "/47591a61-7db2-4784-8fa2-12bdb69b8cd5"
 					(reference "R2")
@@ -806,7 +812,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "56c75555-8b08-46a0-9f65-e73b603829a3")
-		(property "Reference" "R1"
+		(property "Reference" "R14"
 			(at 149.86 97.7899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -869,6 +875,12 @@
 			(uuid "d68a14ed-f560-40cc-a8a7-9ec39da0b9b3")
 		)
 		(instances
+			(project "xor-gate"
+				(path "/3d087e8c-199f-4784-b088-02b40e1b901b/40e6b205-049a-4029-9583-d27f3a1f592b"
+					(reference "R14")
+					(unit 1)
+				)
+			)
 			(project "not-gate"
 				(path "/47591a61-7db2-4784-8fa2-12bdb69b8cd5"
 					(reference "R1")
@@ -889,7 +901,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6cab6fd1-c3b8-4061-91ee-a81649da6ccb")
-		(property "Reference" "Q1"
+		(property "Reference" "Q5"
 			(at 149.86 106.6799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -979,6 +991,12 @@
 			(uuid "f4be1711-0cea-4d9d-a120-e13070dab45d")
 		)
 		(instances
+			(project "xor-gate"
+				(path "/3d087e8c-199f-4784-b088-02b40e1b901b/40e6b205-049a-4029-9583-d27f3a1f592b"
+					(reference "Q5")
+					(unit 1)
+				)
+			)
 			(project "not-gate"
 				(path "/47591a61-7db2-4784-8fa2-12bdb69b8cd5"
 					(reference "Q1")
@@ -1057,6 +1075,12 @@
 			(uuid "5f5e1b93-5be5-4215-97c1-0bd9d68fdf1c")
 		)
 		(instances
+			(project "xor-gate"
+				(path "/3d087e8c-199f-4784-b088-02b40e1b901b/40e6b205-049a-4029-9583-d27f3a1f592b"
+					(reference "#PWR01")
+					(unit 1)
+				)
+			)
 			(project "not-gate"
 				(path "/47591a61-7db2-4784-8fa2-12bdb69b8cd5"
 					(reference "#PWR01")
@@ -1135,6 +1159,12 @@
 			(uuid "e34dd7c1-a730-413b-91e5-0a9afc4b2722")
 		)
 		(instances
+			(project "xor-gate"
+				(path "/3d087e8c-199f-4784-b088-02b40e1b901b/40e6b205-049a-4029-9583-d27f3a1f592b"
+					(reference "#PWR02")
+					(unit 1)
+				)
+			)
 			(project "not-gate"
 				(path "/47591a61-7db2-4784-8fa2-12bdb69b8cd5"
 					(reference "#PWR02")
@@ -1143,10 +1173,4 @@
 			)
 		)
 	)
-	(sheet_instances
-		(path "/"
-			(page "1")
-		)
-	)
-	(embedded_fonts no)
 )

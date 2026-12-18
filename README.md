@@ -21,6 +21,7 @@ The repository currently includes the following projects:
 ### Logic Gates
 
 - [NOR Gate](projects/logic-gates/nor-gate/README.md)
+- [XOR Gate](projects/logic-gates/xor-gate/README.md)
 - [NOT Gate](projects/logic-gates/not-gate/README.md)
 
 ### Arithmetic Circuits
@@ -68,6 +69,7 @@ digital-logic-lab/
 │   ├── logic-gates/
 │   │   ├── nor-gate/
 │   │   └── not-gate/
+│   │   ├── xor-gate/
 │   ├── arithmetic-circuits/
 │   │   ├── full-adder/
 │   │   └── 4bit-ripple-carry-adder/

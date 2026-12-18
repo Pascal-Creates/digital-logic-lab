@@ -1,0 +1,673 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "3d087e8c-199f-4784-b088-02b40e1b901b")
+	(paper "A4")
+	(title_block
+		(date "2026-12-18")
+	)
+	(lib_symbols)
+	(junction
+		(at 133.35 101.6)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0518bdee-0a96-4e0d-bdc3-2ea28bfbdaa5")
+	)
+	(junction
+		(at 107.95 88.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e4e5aef1-8cb1-4d93-b195-17c8027f4376")
+	)
+	(junction
+		(at 107.95 114.3)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f447bd1c-2c07-48b1-8ed1-6a0836f62892")
+	)
+	(wire
+		(pts
+			(xy 158.75 104.14) (xy 165.1 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0b686b67-68f6-445c-b6b8-916726c29c58")
+	)
+	(wire
+		(pts
+			(xy 101.6 88.9) (xy 107.95 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "12b55ee6-306a-4e46-a10e-b90c696ae2ec")
+	)
+	(wire
+		(pts
+			(xy 107.95 99.06) (xy 114.3 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "137ec799-3704-4922-a489-71245da0c2f1")
+	)
+	(wire
+		(pts
+			(xy 107.95 116.84) (xy 139.7 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3b476a45-236e-4f32-8ae8-1369f14c4a0e")
+	)
+	(wire
+		(pts
+			(xy 107.95 104.14) (xy 114.3 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "426c4b40-02dc-4924-8dd3-4dd047e3c572")
+	)
+	(wire
+		(pts
+			(xy 107.95 114.3) (xy 107.95 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "47ba539d-8585-4a5f-b7df-191e50c5617e")
+	)
+	(wire
+		(pts
+			(xy 158.75 88.9) (xy 158.75 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "53f694be-83c0-4cc2-994f-3aca45e5ae58")
+	)
+	(wire
+		(pts
+			(xy 101.6 114.3) (xy 107.95 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5e69d474-1fad-4145-b7be-f53ce3464021")
+	)
+	(wire
+		(pts
+			(xy 158.75 99.06) (xy 165.1 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6663a433-dd82-46f4-a87b-9a0f178d59d2")
+	)
+	(wire
+		(pts
+			(xy 152.4 114.3) (xy 158.75 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7bcc48c2-f256-4680-b0ce-2cc5a7009eb8")
+	)
+	(wire
+		(pts
+			(xy 177.8 101.6) (xy 190.5 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8af56dcf-6f78-4114-be8c-649f5ef9ae90")
+	)
+	(wire
+		(pts
+			(xy 158.75 114.3) (xy 158.75 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "909c2ff2-edfe-4f32-842a-53c9cc681d49")
+	)
+	(wire
+		(pts
+			(xy 107.95 88.9) (xy 107.95 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99f7638c-a251-4ca4-b603-d5e5dfd4d251")
+	)
+	(wire
+		(pts
+			(xy 133.35 101.6) (xy 133.35 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9ff3cb93-c330-4822-83d8-5e9cf6fa6c5b")
+	)
+	(wire
+		(pts
+			(xy 107.95 88.9) (xy 107.95 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "acc877f9-73b9-42a3-bd96-5118db610911")
+	)
+	(wire
+		(pts
+			(xy 133.35 101.6) (xy 133.35 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c4cdf7d0-ef89-43ee-af7a-a1402f1b557e")
+	)
+	(wire
+		(pts
+			(xy 133.35 91.44) (xy 139.7 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d04817e4-9e7b-4281-9787-d1cb84d21423")
+	)
+	(wire
+		(pts
+			(xy 107.95 86.36) (xy 139.7 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d224d472-42c7-4d05-a79c-ba932c6e6532")
+	)
+	(wire
+		(pts
+			(xy 107.95 114.3) (xy 107.95 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d3476222-0b43-4ef5-b774-e4b6a516c089")
+	)
+	(wire
+		(pts
+			(xy 133.35 111.76) (xy 139.7 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e0b4dab1-df9e-4df8-87f8-696d3eed87eb")
+	)
+	(wire
+		(pts
+			(xy 127 101.6) (xy 133.35 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e827a9e8-342c-4558-8664-5ca4988dbcfb")
+	)
+	(wire
+		(pts
+			(xy 203.2 101.6) (xy 215.9 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "effba990-de03-4b6e-9214-af1d38d4e485")
+	)
+	(wire
+		(pts
+			(xy 152.4 88.9) (xy 158.75 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f01454d6-40eb-4e97-93fe-e9d2246512c4")
+	)
+	(hierarchical_label "B"
+		(shape input)
+		(at 101.6 114.3 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "0ad9cc70-7c97-45d1-9338-2325d8f95e37")
+	)
+	(hierarchical_label "Y"
+		(shape output)
+		(at 215.9 101.6 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6fdcc198-afec-46bf-ac44-670e3ff13f46")
+	)
+	(hierarchical_label "A"
+		(shape input)
+		(at 101.6 88.9 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "961c612c-04ab-4c41-b47b-a677502fa898")
+	)
+	(sheet
+		(at 190.5 95.25)
+		(size 12.7 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "40e6b205-049a-4029-9583-d27f3a1f592b")
+		(property "Sheetname" "NOT1"
+			(at 190.5 94.5384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "..\\..\\not-gate\\design\\not-gate.kicad_sch"
+			(at 190.5 108.5346 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "A" input
+			(at 190.5 101.6 180)
+			(uuid "db97b11c-efae-4135-b7b9-5c83c4e481fe")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "Y" output
+			(at 203.2 101.6 0)
+			(uuid "112be1e0-3a7a-4401-aba0-2ff823daf007")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "xor-gate"
+				(path "/3d087e8c-199f-4784-b088-02b40e1b901b"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 139.7 107.95)
+		(size 12.7 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "559151b6-6fb1-4e59-9c98-9fa49974187e")
+		(property "Sheetname" "NOR3"
+			(at 139.7 107.2384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "../../nor-gate/design/nor-gate.kicad_sch"
+			(at 139.7 121.2346 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "A" input
+			(at 139.7 111.76 180)
+			(uuid "9ca9f915-9dd0-4493-bfb5-24373e8b19a3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "B" input
+			(at 139.7 116.84 180)
+			(uuid "7daada59-6189-4f60-bd42-5bf3f80460a1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "Y" output
+			(at 152.4 114.3 0)
+			(uuid "7a622ddf-04d9-4c54-a350-9bb256f8edc5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "xor-gate"
+				(path "/3d087e8c-199f-4784-b088-02b40e1b901b"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 114.3 95.25)
+		(size 12.7 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "7c6e650c-c122-4bd5-b043-68e6c79b5232")
+		(property "Sheetname" "NOR1"
+			(at 114.3 94.5384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "..\\..\\nor-gate\\design\\nor-gate.kicad_sch"
+			(at 114.3 108.5346 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "A" input
+			(at 114.3 99.06 180)
+			(uuid "f60a4c25-b798-40de-85cf-e8f17962108b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "B" input
+			(at 114.3 104.14 180)
+			(uuid "f1e1962d-2ab4-4d4e-b459-46c9a38ffdf6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "Y" output
+			(at 127 101.6 0)
+			(uuid "2af156cc-9e63-42b5-a0d4-66c04a574062")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "xor-gate"
+				(path "/3d087e8c-199f-4784-b088-02b40e1b901b"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 165.1 95.25)
+		(size 12.7 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "8c693811-1bd4-4f40-ac23-087ab36de40b")
+		(property "Sheetname" "NOR4"
+			(at 165.1 94.5384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "../../nor-gate/design/nor-gate.kicad_sch"
+			(at 165.1 108.5346 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "A" input
+			(at 165.1 99.06 180)
+			(uuid "569cced1-2f64-49f9-b5c1-21ab678abeb2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "B" input
+			(at 165.1 104.14 180)
+			(uuid "9cdb20b8-a97d-4f1f-bb46-7618f0c89a95")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "Y" output
+			(at 177.8 101.6 0)
+			(uuid "dcffb973-11d6-4a0c-8ab4-7eb4323eb70e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "xor-gate"
+				(path "/3d087e8c-199f-4784-b088-02b40e1b901b"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 139.7 82.55)
+		(size 12.7 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "fa657f32-ea7d-4196-85f0-29dc21fd31f1")
+		(property "Sheetname" "NOR2"
+			(at 139.7 81.8384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "../../nor-gate/design/nor-gate.kicad_sch"
+			(at 139.7 95.8346 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "A" input
+			(at 139.7 86.36 180)
+			(uuid "f44a42fc-a29c-4993-9e46-7cf571a992ed")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "B" input
+			(at 139.7 91.44 180)
+			(uuid "920641ee-73e9-45f8-82b1-96d76908d58a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "Y" output
+			(at 152.4 88.9 0)
+			(uuid "4df6289f-f4cd-4207-8b7c-77edc3e9b813")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "xor-gate"
+				(path "/3d087e8c-199f-4784-b088-02b40e1b901b"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

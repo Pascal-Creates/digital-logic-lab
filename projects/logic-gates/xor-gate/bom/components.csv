@@ -1,0 +1,4 @@
+Reference, Component     , Value, Quantity
+Q1-Q5    , NPN Transistor, BC549,        5
+R1-R5    , Resistor      , 1 kΩ ,        5
+R6-R14   , Resistor      , 10 kΩ,        9
