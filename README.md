@@ -33,6 +33,10 @@ The repository currently includes the following projects:
 
 - [Configurable Clock](projects/timing-circuits/configurable-clock/README.md)
 
+### Switching Circuits
+
+- [16-Channel Switch Module](projects/switching-circuits/16-channel-switch-module/README.md)
+
 More projects will be added as development progresses.
 
 ## Documentation
@@ -46,6 +50,7 @@ Projects may include:
 - Simulation results
 - Measurements and test results
 - Photos of physical implementations
+- Pin assignments and connection diagrams
 - Animated demonstrations (GIFs)
 
 The available documentation depends on the individual project.
@@ -65,16 +70,18 @@ digital-logic-lab/
 ├── LICENSE-HARDWARE
 ├── LICENSE-DOCUMENTATION
 ├── LICENSE-CODE
-├── projects/
-│   ├── logic-gates/
-│   │   ├── nor-gate/
-│   │   └── not-gate/
-│   │   ├── xor-gate/
-│   ├── arithmetic-circuits/
-│   │   ├── full-adder/
-│   │   └── 4bit-ripple-carry-adder/
-│   └── timing-circuits/
-        └── configurable-clock/
+└── projects/
+    ├── logic-gates/
+    │   ├── nor-gate/
+    │   ├── not-gate/
+    │   └── xor-gate/
+    ├── arithmetic-circuits/
+    │   ├── full-adder/
+    │   └── 4bit-ripple-carry-adder/
+    ├── timing-circuits/
+    │   └── configurable-clock/
+    └── switching-circuits/
+        └── 16-channel-switch-module/
 ```
 
 ## Project Status
@@ -90,6 +97,7 @@ Some planned areas of exploration include:
 - More complex combinational logic
 - Sequential logic circuits
 - Registers and memory
+- Control and signal routing circuits
 - Arithmetic Logic Unit (ALU)
 - A transistor-based 4-bit computer
 
