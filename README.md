@@ -37,9 +37,9 @@ The repository currently includes the following projects:
 
 - [16-Channel Switch Module](projects/input-circuits/16-channel-switch-module/README.md)
 
-### Output Modules
+### Output Circuits
 
-- [16-Channel LED Module](projects/output-modules/16-channel-led-module/README.md)
+- [16-Channel LED Module](projects/output-circuits/16-channel-led-module/README.md)
 
 More projects will be added as development progresses.
 
@@ -90,7 +90,7 @@ digital-logic-lab/
     ├── input-circuits/
     │   └── 16-channel-switch-module/
     │
-    └── output-modules/
+    └── output-circuits/
         └── 16-channel-led-module/
 ```
 
