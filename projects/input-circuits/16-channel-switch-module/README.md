@@ -58,11 +58,22 @@ Project files are located in the [`design/`](design/) directory.
 
 ## Schematic
 
-\<p align="center">   \<img src="images/schematic.png" width="600" alt="16-channel switch module schematic"> \</p>
+<p align="center">
+  <img src="images/schematic.png" width="600" alt="16-channel switch module schematic">
+</p>
 
 ## Images
 
-\<table>   \<tr>     \<th>Circuit Detail 1\</th>     \<th>Circuit Detail 2\</th>   \</tr>   \<tr>     \<td>\<img src="images/circuit-detail-1.jpg" width="250" alt="Switch module circuit detail 1">\</td>     \<td>\<img src="images/circuit-detail-2.jpg" width="250" alt="Switch module circuit detail 2">\</td>   \</tr> \</table>
+<table>
+  <tr>
+    <th>Circuit Detail 1</th>
+    <th>Circuit Detail 2</th>
+  </tr>
+  <tr>
+    <td><img src="images/circuit-detail-1.jpg" width="250" alt="Switch module circuit detail 1"></td>
+    <td><img src="images/circuit-detail-2.jpg" width="250" alt="Switch module circuit detail 2"></td>
+  </tr>
+</table>
 
 ## Status
 
