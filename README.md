@@ -33,9 +33,13 @@ The repository currently includes the following projects:
 
 - [Configurable Clock](projects/timing-circuits/configurable-clock/README.md)
 
-### Switching Circuits
+### Input Circuits
 
-- [16-Channel Switch Module](projects/switching-circuits/16-channel-switch-module/README.md)
+- [16-Channel Switch Module](projects/input-circuits/16-channel-switch-module/README.md)
+
+### Output Modules
+
+- [16-Channel LED Module](projects/output-modules/16-channel-led-module/README.md)
 
 More projects will be added as development progresses.
 
@@ -75,13 +79,19 @@ digital-logic-lab/
     │   ├── nor-gate/
     │   ├── not-gate/
     │   └── xor-gate/
+    │
     ├── arithmetic-circuits/
     │   ├── full-adder/
     │   └── 4bit-ripple-carry-adder/
+    │
     ├── timing-circuits/
     │   └── configurable-clock/
-    └── switching-circuits/
-        └── 16-channel-switch-module/
+    │
+    ├── input-circuits/
+    │   └── 16-channel-switch-module/
+    │
+    └── output-modules/
+        └── 16-channel-led-module/
 ```
 
 ## Project Status
